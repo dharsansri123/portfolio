@@ -1,0 +1,306 @@
+<mat-toolbar class="navbar" [class.scrolled]="scrolled">
+  <span class="logo">Sridharsan<span class="dot">.</span></span>
+  <span class="spacer"></span>
+
+  <nav class="nav-links">
+    <button mat-button (click)="scroll(home)">Home</button>
+    <button mat-button (click)="scroll(skills)">Skills</button>
+    <button mat-button (click)="scroll(experience)">Experience</button>
+    <button mat-button (click)="scroll(projects)">Projects</button>
+    <button mat-button (click)="scroll(achievements)">Achievements</button>
+    <button mat-button (click)="scroll(contact)">Contact</button>
+  </nav>
+<a
+  class="resume-btn"
+  href="/Sridharsan_S_FullStack_Resume.pdf"
+  download="Sridharsan_S_FullStack_Resume.pdf"
+>
+   Resume
+</a>
+  <button mat-icon-button class="hamburger" (click)="toggleMobileMenu()">
+    <mat-icon>{{ mobileMenuOpen ? 'close' : 'menu' }}</mat-icon>
+  </button>
+</mat-toolbar>
+
+<div class="mobile-menu" [class.open]="mobileMenuOpen">
+  <button mat-button (click)="scroll(home); toggleMobileMenu()">Home</button>
+  <button mat-button (click)="scroll(skills); toggleMobileMenu()">Skills</button>
+  <button mat-button (click)="scroll(experience); toggleMobileMenu()">Experience</button>
+  <button mat-button (click)="scroll(projects); toggleMobileMenu()">Projects</button>
+  <button mat-button (click)="scroll(achievements); toggleMobileMenu()">Achievements</button>
+  <button mat-button (click)="scroll(contact); toggleMobileMenu()">Contact</button>
+  <!-- <a class="resume-btn-mobile" style="margin-bottom: 3px;" href="/bharath-resume.pdf" download>
+    <mat-icon>description</mat-icon> Download Resume
+  </a> -->
+</div>
+
+<section #home class="hero">
+  <div class="hero-content">
+    <h1>Sridharsan S<span class="dot">.</span></h1>
+    <h2>Angular Full Stack Developer</h2>
+   <P>I am a Full-Stack Developer specializing in Angular, Node.js,
+    and SQL Server, with experience building scalable web applications and 
+    enterprise solutions. I focus on clean architecture, performance optimization,
+    and business process automation, delivering reliable, maintainable,
+    user-centric software that solves real-world challenges.</P>
+
+    <div class="hero-actions">
+      <button mat-raised-button color="primary" (click)="scroll(projects)">View Projects</button>
+      <button mat-stroked-button color="primary" (click)="scroll(contact)">Contact Me</button>
+    </div>
+  </div>
+</section>
+
+<section #skills class="section">
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="underline"></div>
+
+  <div class="card-grid">
+    <mat-card class="skill-card">
+      <h3>Frontend</h3>
+      <div class="badges">
+        <span class="badge">HTML</span>
+        <span class="badge">CSS</span>
+        <span class="badge">Javascript</span>
+        <span class="badge">Angular</span>
+        <span class="badge">TypeScript</span>
+        <span class="badge">Angular Material</span>
+        <span class="badge">Bootstrap</span>
+      </div>
+    </mat-card>
+
+    <mat-card class="skill-card">
+      <h3>Backend & Tools</h3>
+      <div class="badges">
+        <span class="badge">Node.js</span>
+        <span class="badge">REST APIs</span>
+        <span class="badge">MSSQL</span>
+        <span class="badge">Git</span>
+        <span class="badge">Postman</span>
+      </div>
+    </mat-card>
+  </div>
+
+  <mat-card class="chart-card">
+    <h3 class="chart-title">Skill Distribution</h3>
+    <div id="skillsChart" class="chart"></div>
+  </mat-card>
+</section>
+<section #experience class="section alt">
+  <h2 class="section-title">Professional Experience</h2>
+  <div class="underline"></div>
+
+  <mat-card class="experience-card">
+    <h3>AIVA Ventures LLP</h3>
+    <p class="role">Software Engineer | April 2025 – Present</p>
+
+<ul>
+  <li>Developed and maintained Angular-based ERP modules, implementing reusable component architecture to improve application maintainability and user experience.</li>
+  <li>Built and integrated dynamic business workflows including pricing engines, GST/tax calculations, approval processes, and real-time data management.</li>
+  <li>Designed and consumed REST APIs for seamless communication between frontend and backend systems.</li>
+ 
+  <li>Integrated Angular applications with MSSQL databases and backend services for efficient data processing and reporting.</li>
+  <li>Performed manual testing, API validation, and defect analysis to ensure application reliability and business-rule compliance.</li>
+  <li>Managed IIS deployments, production releases, and post-deployment support activities.</li>
+  <li>Collaborated with cross-functional teams in Agile environments to deliver high-quality enterprise applications.</li>
+</ul>
+
+<h4>Key Responsibilities</h4>
+<ul>
+  <li>Design, develop, and maintain enterprise-grade ERP applications using Angular, TypeScript, Node.js, and MSSQL.</li>
+  <li>Create reusable UI components, services, and modules following best development practices.</li>
+  <li>Optimize application performance, scalability, and maintainability.</li>
+  <li>Develop and integrate RESTful APIs to support business-critical workflows.</li>
+  <li>Participate in requirement analysis, testing, debugging, and production support activities.</li>
+  <li>Work closely with QA, business analysts, and stakeholders to deliver production-ready solutions.</li>
+</ul>
+  </mat-card>
+</section>
+
+<section #projects class="section projects-section">
+  <h2 class="section-title">Projects</h2>
+  <div class="underline"></div>
+
+  <div class="card-grid">
+
+<!-- Dashboard -->
+<mat-card class="project-card">
+  <h3>Engineering Estimation & Costing System</h3>
+  <p class="project-tech">
+  Angular · TypeScript · Node.js · REST APIs · SQL Server
+</p>
+  <h4>Problem</h4>
+  <p>
+    Manual estimation and costing processes were time-consuming and prone to
+    calculation errors, making it difficult to generate accurate production
+    costs and quotations.
+  </p>
+
+  <h4>Solution</h4>
+  <ul>
+    <li>Developed a web-based estimation and costing module using Angular.</li>
+    <li>Automated casting weight, pouring weight, material cost, and production cost calculations.</li>
+    <li>Integrated REST APIs for real-time retrieval and storage of estimation data.</li>
+    <li>Implemented reactive forms with validations to ensure data accuracy.</li>
+    <li>Created reusable Angular components and services to improve maintainability.</li>
+    <li>Performed testing and validation of costing calculations against business requirements.</li>
+  </ul>
+
+  <p class="project-impact">
+    Impact: Reduced manual calculation effort, improved costing accuracy, and accelerated the estimation process for engineering and manufacturing teams.
+  </p>
+</mat-card>
+
+<!-- Machine Estimation & Costing -->
+<mat-card class="project-card highlight-project">
+  <h3>Machine Estimation & Costing System</h3>
+  <p class="project-tech">Angular · TypeScript · Node.js · REST APIs · SQL Server</p>
+
+  <h4>Problem</h4>
+  <p>
+    Manual machine costing and estimation processes were time-consuming,
+    error-prone, and required significant effort to calculate production costs,
+    material costs, and operation charges accurately.
+  </p>
+
+  <h4>Solution</h4>
+  <ul>
+    <li>Developed a web-based estimation and costing module using Angular.</li>
+    <li>Automated machine cost, material cost, production cost, and cycle time calculations.</li>
+    <li>Implemented dynamic costing formulas based on business requirements.</li>
+    <li>Integrated REST APIs for real-time retrieval of machine, material, and customer data.</li>
+    <li>Built reusable Angular components and reactive forms with validations.</li>
+    <li>Performed testing and validation to ensure costing accuracy and reliability.</li>
+  </ul>
+
+  <p class="project-impact">
+    Impact: Reduced manual effort, improved estimation accuracy, accelerated quotation generation, and enhanced decision-making for production planning.
+  </p>
+</mat-card>
+
+    <!-- Daily Planning -->
+    <mat-card class="project-card">
+      <h3>Daily Planning & Task Management</h3>
+      <p class="project-tech">Angular · Node.js · MSSQL · Nodemailer</p>
+
+      <h4>Problem</h4>
+      <p>
+        Daily task tracking was unstructured, leading to missed follow-ups
+        and lack of timely notifications.
+      </p>
+
+      <h4>Solution</h4>
+      <ul>
+        <li>Developed a Daily Planning module using Agile methodology.</li>
+        <li>Built RESTful APIs for smooth frontend-backend integration.</li>
+        <li>Integrated Nodemailer for automated email alerts.</li>
+        <li>Optimized backend logic and database queries.</li>
+      </ul>
+
+      <p class="project-impact">
+        Impact: Improved task accountability and workflow efficiency.
+      </p>
+    </mat-card>
+
+    <!-- Monthly Planning -->
+    <mat-card class="project-card">
+      <h3>Monthly Planning & Automation Module</h3>
+      <p class="project-tech">Angular · Node.js · MSSQL</p>
+
+      <h4>Problem</h4>
+      <p>
+        Monthly planning involved repetitive manual calculations
+        and complex database operations.
+      </p>
+
+      <h4>Solution</h4>
+      <ul>
+        <li>Developed a Monthly Planning module for business automation.</li>
+        <li>Optimized SQL queries, stored procedures, cursors, and triggers.</li>
+        <li>Automated data processing for consistency and accuracy.</li>
+      </ul>
+
+      <p class="project-impact">
+        Impact: Reduced processing time and improved data reliability.
+      </p>
+    </mat-card>
+
+  </div>
+</section>
+
+
+<section #achievements class="section alt">
+  <h2 class="section-title">Achievements & Certifications</h2>
+  <div class="underline"></div>
+
+  <div class="card-grid">
+
+
+<mat-card class="achievement-card">
+  <h3>First Class Graduation</h3>
+  <p><strong>Anna University</strong></p>
+  <p>2024</p>
+  <p class="achievement-desc">
+    Successfully completed Bachelor of Technology in Information Technology
+    with First Class distinction under Anna University, demonstrating strong
+    academic performance, technical proficiency, and commitment to continuous learning.
+  </p>
+</mat-card>
+
+
+    <mat-card class="achievement-card">
+      <h3>Certified Python Developer</h3>
+      <p><strong>Udemy</strong></p>
+      <p class="achievement-desc">
+        Earned certification in Python programming, covering core concepts,
+        problem-solving techniques, and application development.
+      </p>
+    </mat-card>
+
+    <mat-card class="achievement-card">
+      <h3>Manual Software Testing</h3>
+      <p><strong>Udemy</strong></p>
+      <p class="achievement-desc">
+        Completed training in Manual Testing, including test case design,
+        bug reporting, functional testing, and API testing fundamentals.
+      </p>
+    </mat-card>
+
+    <mat-card class="achievement-card">
+      <h3>District-Level Kho-Kho Competition</h3>
+      <p><strong>1st Place – 2017</strong></p>
+      <p class="achievement-desc">
+        Secured first place in a district-level Kho-Kho competition,
+        demonstrating teamwork, discipline, and leadership skills.
+      </p>
+    </mat-card>
+
+
+  </div>
+</section>
+<section #contact class="section contact-section">
+  <h2 class="section-title">Get In Touch</h2>
+  <div class="underline"></div>
+  <p class="contact-sub">Open to Angular / Full-Stack Developer opportunities.</p>
+
+  <div class="contact-cards">
+    <mat-card class="contact-card">
+      <div class="contact-item">
+        <mat-icon>email</mat-icon>
+        <span>Sridharsan@gmail.com</span>
+      </div>
+      <div class="contact-item">
+        <mat-icon>phone</mat-icon>
+        <span>+91 6369986223</span>
+      </div>
+      <div class="contact-item">
+        <mat-icon>link</mat-icon>
+        <a href="https://www.linkedin.com/in/dharsan-sri-9442922a5/" target="_blank">linkedin.com/in/dharsan-sri-9442922a5</a>
+      </div>
+    </mat-card>
+  </div>
+</section>
+
+<button class="scroll-top" *ngIf="showScrollTop" (click)="scrollToTop()">
+  <mat-icon>keyboard_arrow_up</mat-icon>
+</button>
