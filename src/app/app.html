@@ -10,13 +10,13 @@
     <button mat-button (click)="scroll(achievements)">Achievements</button>
     <button mat-button (click)="scroll(contact)">Contact</button>
   </nav>
-<a
+<!-- <a
   class="resume-btn"
   href="/Sridharsan_S_FullStack_Resume.pdf"
   download="Sridharsan_S_FullStack_Resume.pdf"
 >
    Resume
-</a>
+</a> -->
   <button mat-icon-button class="hamburger" (click)="toggleMobileMenu()">
     <mat-icon>{{ mobileMenuOpen ? 'close' : 'menu' }}</mat-icon>
   </button>
@@ -38,15 +38,39 @@
   <div class="hero-content">
     <h1>Sridharsan S<span class="dot">.</span></h1>
     <h2>Angular Full Stack Developer</h2>
-   <P>I am a Full-Stack Developer specializing in Angular, Node.js,
-    and SQL Server, with experience building scalable web applications and 
-    enterprise solutions. I focus on clean architecture, performance optimization,
-    and business process automation, delivering reliable, maintainable,
-    user-centric software that solves real-world challenges.</P>
+
+    <p>
+      I am a Full-Stack Developer specializing in Angular, Node.js,
+      and SQL Server, with experience building scalable web applications
+      and enterprise solutions. I focus on clean architecture,
+      performance optimization, and business process automation,
+      delivering reliable, maintainable, user-centric software that
+      solves real-world challenges.
+    </p>
 
     <div class="hero-actions">
-      <button mat-raised-button color="primary" (click)="scroll(projects)">View Projects</button>
-      <button mat-stroked-button color="primary" (click)="scroll(contact)">Contact Me</button>
+      <button
+        mat-raised-button
+        color="primary"
+        (click)="scroll(projects)">
+        View Projects
+      </button>
+
+      <button
+        mat-stroked-button
+        color="primary"
+        (click)="scroll(contact)">
+        Contact Me
+      </button>
+
+      <a
+        mat-raised-button
+        color="accent"
+        class="resume-button"
+        href="/Sridharsan_S_FullStack_Resume.pdf"
+        target="_blank">
+        Resume
+      </a>
     </div>
   </div>
 </section>
